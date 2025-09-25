@@ -1,0 +1,17 @@
+
+export enum WorkflowStep {
+  UPLOAD,
+  GENERATING_SCENES,
+  SCENE_SELECTION,
+  GENERATING_PROMPT,
+  PROMPT_READY,
+  GENERATING_IMAGE,
+  COMPLETE,
+}
+
+export enum AgentStatus {
+  IDLE,
+  WORKING,
+  DONE,
+  ERROR,
+}
